@@ -4,7 +4,10 @@
 
 我是 Feng-Yuan Kuo，在台灣做 3D 視覺與重建開發，主要方向是 Gaussian Splatting 和行動裝置上的模型訓練。
 
-[![LichtFeld Studio 貢獻者](assets/lichtfeld-contributor.zh-TW.svg)](https://github.com/MrNeRF/LichtFeld-Studio)
+<a href="https://github.com/MrNeRF/LichtFeld-Studio">
+  <img src="assets/lichtfeld-contributor.zh-TW.svg" alt="LichtFeld Studio 貢獻者" height="44">
+  <img src="https://img.shields.io/github/stars/MrNeRF/LichtFeld-Studio?style=for-the-badge&amp;label=%E2%98%85%20%E6%98%9F%E6%95%B8&amp;labelColor=131b2c&amp;color=72501c" alt="LichtFeld Studio 的 GitHub 星數" width="182" height="44">
+</a>
 
 修正 PNG 資料集訓練不收斂的問題。 [PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)
 
