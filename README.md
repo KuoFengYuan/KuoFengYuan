@@ -4,7 +4,9 @@
 
 I'm Feng-Yuan Kuo, a developer based in Taiwan. I work on 3D vision and reconstruction, with a focus on Gaussian Splatting and training models directly on mobile devices.
 
-**[LichtFeld Studio](https://github.com/MrNeRF/LichtFeld-Studio) contributor.** Fixed a regression that prevented training from converging on PNG datasets. [PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)
+[![LichtFeld Studio contributor](assets/lichtfeld-contributor.svg)](https://github.com/MrNeRF/LichtFeld-Studio)
+
+Fixed a regression that prevented training from converging on PNG datasets. [PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)
 
 - **On-device 3DGS:** Swift and Metal training on iPhone, with live previews and model editing.
 - **Capture and reconstruction:** ARKit/LiDAR capture, camera-pose refinement, depth fusion and COLMAP dataset preparation.

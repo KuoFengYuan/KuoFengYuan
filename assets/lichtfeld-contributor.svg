@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="44" viewBox="0 0 272 44" role="img" aria-labelledby="title">
+  <title id="title">LichtFeld Studio contributor</title>
+  <rect x=".5" y=".5" width="271" height="43" rx="9" fill="#131b2c" stroke="#435777"/>
+  <rect x="9" y="9" width="26" height="26" rx="6" fill="#233958"/>
+  <g stroke="#a9d9ff" stroke-width="1.5" fill="#233958">
+    <path d="M17 16v12m0-12c0 4.5 2.5 6.5 9 6.5" fill="none"/>
+    <circle cx="17" cy="16" r="1.7"/>
+    <circle cx="17" cy="28" r="1.7"/>
+    <circle cx="26" cy="22.5" r="1.7"/>
+  </g>
+  <rect x="172" y="11" width="89" height="22" rx="5" fill="#233958"/>
+  <g font-family="system-ui, 'Segoe UI', sans-serif">
+    <text x="44" y="27" fill="#f0f5ff" font-size="14" font-weight="650">LichtFeld Studio</text>
+    <text x="216.5" y="26" text-anchor="middle" fill="#a9d9ff" font-size="12" font-weight="650">Contributor</text>
+  </g>
+</svg>
