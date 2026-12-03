@@ -4,6 +4,8 @@
 
 我是 Feng-Yuan Kuo，在台灣做 3D 視覺與重建開發，主要方向是 Gaussian Splatting 和行動裝置上的模型訓練。
 
+**[LichtFeld Studio](https://github.com/MrNeRF/LichtFeld-Studio) 貢獻者。** 修正 PNG 資料集訓練不收斂的問題。 [PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)
+
 - **手機端 3DGS**：用 Swift 和 Metal 在 iPhone 上訓練，提供即時預覽與模型編輯。
 - **拍攝與重建**：ARKit／LiDAR 拍攝、相機姿態優化、深度融合與 COLMAP 資料集整理。
 - **3D 檢視工具**：網頁上的 Splat 模型檢視，以及 CesiumJS、3D Tiles 地理空間資料展示。
