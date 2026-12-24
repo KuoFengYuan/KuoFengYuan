@@ -5,7 +5,8 @@
 我開發 3D 重建工具，涵蓋 ARKit／LiDAR 拍攝、深度融合、COLMAP 相機姿態優化、手機端 Gaussian Splatting 訓練與網頁檢視。
 
 > **[LichtFeld Studio](https://github.com/MrNeRF/LichtFeld-Studio) 貢獻者** [![GitHub 星數 4,000+](https://img.shields.io/github/stars/MrNeRF/LichtFeld-Studio?style=social&label=%E6%98%9F%E6%95%B8)](https://github.com/MrNeRF/LichtFeld-Studio)\
-> 修正 PNG 資料集訓練不收斂的問題（[已合併的 PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)）。
+> 我開發的 [Capture Bridge](https://github.com/KuoFengYuan/lichtfeld-capture-bridge) 已在[社群外掛市集](https://lichtfeld.io/plugins/)上架（[PR #62](https://github.com/MrNeRF/lichtfeld-studio-web/pull/62)）。\
+> 修正 PNG 資料集訓練不收斂的問題（[PR #4346](https://github.com/MrNeRF/LichtFeld-Studio/pull/4346)）。
 
 ## AnyReplica
 
@@ -26,6 +27,8 @@ https://github.com/user-attachments/assets/3f8944d1-145c-4fc3-96c1-3cb5fdb734bf
 
 ### 拍攝與重建
 
+- **[Capture Bridge](https://github.com/KuoFengYuan/lichtfeld-capture-bridge)** 透過 LoopMap 或 VGGT-Omega，將照片、影片與 360° 全景影像轉成 COLMAP 資料集。可直接在 LichtFeld Studio 精修相機姿態並訓練 3DGS 模型。\
+  [重建示範](https://github.com/KuoFengYuan/lichtfeld-capture-bridge/blob/main/README.zh-TW.md#重建案例) · [881 張照片實測](https://github.com/KuoFengYuan/lichtfeld-capture-bridge/blob/main/docs/design.zh-TW.md#走廊)
 - **[prior-pose-refine](https://github.com/KuoFengYuan/prior-pose-refine)** 用 COLMAP 修正相機姿態、焦距與鏡頭畸變，支援 AnyReplica 拍攝資料與其他相容的先驗模型。輸出去畸變的 3DGS 資料集，並維持與輸入的公尺座標系對齊。\
   [運作方式](https://github.com/KuoFengYuan/prior-pose-refine/blob/main/docs/method.zh-TW.md) · [實驗數據](https://github.com/KuoFengYuan/prior-pose-refine/blob/main/docs/benchmark.zh-TW.md)
 - **[align-capture](https://github.com/KuoFengYuan/align-capture)** 從無人機 RTSP 影像擷取照片，寫入對應的 MAVLink GPS 資料，供 COLMAP 使用。
